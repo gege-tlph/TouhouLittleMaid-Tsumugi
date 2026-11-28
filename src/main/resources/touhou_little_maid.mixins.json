@@ -35,7 +35,8 @@
     "client.InventoryScreenMixin",
     "client.LanguageMixin",
     "client.LevelRendererMixin",
-    "client.LivingEntityRendererMixin"
+    "client.LivingEntityRendererMixin",
+    "client.MultiPlayerGameModeInvoker"
   ],
   "injectors": {
     "defaultRequire": 1

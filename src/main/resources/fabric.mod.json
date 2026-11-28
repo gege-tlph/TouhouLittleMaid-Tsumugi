@@ -61,7 +61,9 @@
       "com.github.tartaricacid.touhoulittlemaid.entity.ai.brain.task.MaidTableFoodGameTest",
       "com.github.tartaricacid.touhoulittlemaid.command.TlmCommandSmokeGameTest",
       "com.github.tartaricacid.touhoulittlemaid.ai.manager.site.DedicatedSiteFilesGameTest",
-      "com.github.tartaricacid.touhoulittlemaid.entity.passive.MaidUpstreamBugFixGameTest"
+      "com.github.tartaricacid.touhoulittlemaid.entity.passive.MaidUpstreamBugFixGameTest",
+      "com.github.tartaricacid.touhoulittlemaid.entity.passive.MaidLeashSaveGameTest",
+      "com.github.tartaricacid.touhoulittlemaid.event.maid.CarriedMaidServerStopGameTest"
     ]
   },
   "mixins": [
