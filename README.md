@@ -21,7 +21,7 @@
 
 | Minecraft | 加载器 | 分支 | 状态 |
 |---|---|---|---|
-| 26.1.2 | Fabric | [`port/26.1.2-fabric`](https://github.com/gege-tlph/TouhouLittleMaid-Tsumugi/tree/port/26.1.2-fabric) | `v1.0.23-beta.1`，Beta |
+| 26.1.2 | Fabric | [`port/26.1.2-fabric`](https://github.com/gege-tlph/TouhouLittleMaid-Tsumugi/tree/port/26.1.2-fabric) | `v1.0.23-beta.2`，Beta |
 | 1.21.11 | Fabric | [`port/1.21.11-fabric`](https://github.com/gege-tlph/TouhouLittleMaid-Tsumugi/tree/port/1.21.11-fabric) | 稳定维护 |
 
 每个 Minecraft 版本使用独立分支维护。构件、依赖和存档均应按目标版本核对，不要跨版本混装。

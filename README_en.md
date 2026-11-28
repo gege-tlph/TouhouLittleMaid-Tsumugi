@@ -22,7 +22,7 @@ See the [Touhou Little Maid Wiki](http://page.cfpa.team/TouhouLittleMaid/) for g
 
 | Minecraft | Loader | Branch | Status |
 |---|---|---|---|
-| 26.1.2 | Fabric | [`port/26.1.2-fabric`](https://github.com/gege-tlph/TouhouLittleMaid-Tsumugi/tree/port/26.1.2-fabric) | `v1.0.22-beta.1`, Beta |
+| 26.1.2 | Fabric | [`port/26.1.2-fabric`](https://github.com/gege-tlph/TouhouLittleMaid-Tsumugi/tree/port/26.1.2-fabric) | `v1.0.23-beta.2`, Beta |
 | 1.21.11 | Fabric | [`port/1.21.11-fabric`](https://github.com/gege-tlph/TouhouLittleMaid-Tsumugi/tree/port/1.21.11-fabric) | Stable maintenance |
 
 Each Minecraft version is maintained on an independent branch. Match the artifact, dependencies and save data

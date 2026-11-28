@@ -181,6 +181,7 @@ public class TouhouLittleMaidFabric implements ModInitializer {
         EntityMountEvent.CALLBACK.register(MaidMountEvent::onMaidMount);
         LivingEntityUseItemFinishEvent.CALLBACK.register(PotionItemUse::onMaidPotionItemUse);
         InteractMaidEvent.CALLBACK.register(SaddleMaidEvent::onInteract);
+        ServerLifecycleEvents.SERVER_STOPPING.register(SaddleMaidEvent::onServerStopping);
         InteractMaidEvent.CALLBACK.register(SlabClickEvent::onInteract);
         InteractMaidEvent.CALLBACK.register(LOWEST, SwitchSittingEvent::onInteractMaid);
         InteractMaidEvent.CALLBACK.register(UseFavorabilityToolEvent::onInteract);

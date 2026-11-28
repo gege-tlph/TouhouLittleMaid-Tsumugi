@@ -481,6 +481,26 @@ public class EntityMaid extends MaidManagerHost implements IEntity, CrossbowAtta
                 this, target, this.emergencyCombatManager.getTargetingContext());
     }
 
+    /**
+     * 不写出「没有挂点」的拴绳数据，恢复 1.21.1 的存档行为（issue #3）。
+     *
+     * <p>解开拴绳时服务端发 {@code ClientboundSetEntityLinkPacket(entity, null)}，客户端据此调用
+     * {@code setDelayedLeashHolderId(0)}，留下一个既无持有者、也无 {@code delayedLeashInfo} 的
+     * {@link Leashable.LeashData}。原版客户端从不存档，这个状态本来无害；但智能方块收女仆时
+     * 客户端也会跑一遍 {@code saveWithoutId}，而新版 {@code LeashData.CODEC} 对无挂点的数据直接
+     * {@code requireNonNull}，抛出「Invalid LeashData had no attachment」使游戏崩溃。
+     *
+     * <p>1.21.1 的 {@code writeLeashData} 在既无持有者也无延迟信息时什么都不写；服务端的拴绳数据
+     * 总有其一，所以这里只改变客户端那条必然会崩的存档路径。
+     */
+    @Override
+    public void writeLeashData(ValueOutput output, @Nullable Leashable.LeashData leashData) {
+        if (leashData != null && leashData.leashHolder == null && leashData.delayedLeashInfo == null) {
+            return;
+        }
+        super.writeLeashData(output, leashData);
+    }
+
     @Override
     public void addAdditionalSaveData(ValueOutput output) {
         super.addAdditionalSaveData(output);
