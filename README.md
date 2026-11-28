@@ -13,10 +13,10 @@ repositories {
 
 dependencies {
     // Minecraft 1.21.11
-    modCompileOnly "io.github.gege-tlph:touhoulittlemaid-fabric:0.8.8-neo1.5.3+mc1.21.11"
+    modCompileOnly "io.github.gege-tlph:touhoulittlemaid-fabric:0.8.8.1-neo1.5.3+mc1.21.11"
 
     // Minecraft 26.1.2
-    // modCompileOnly "io.github.gege-tlph:touhoulittlemaid-fabric:1.0.23-beta.1+mc26.1.2"
+    // modCompileOnly "io.github.gege-tlph:touhoulittlemaid-fabric:1.0.23-beta.2+mc26.1.2"
 }
 ```
 
@@ -24,8 +24,10 @@ dependencies {
 
 | 版本 | Minecraft | 性质 |
 |---|---|---|
-| `0.8.8-neo1.5.3+mc1.21.11` | 1.21.11 | 正式版 |
-| `1.0.23-beta.1+mc26.1.2` | 26.1.2 | Beta |
+| `0.8.8.1-neo1.5.3+mc1.21.11` | 1.21.11 | 正式版 |
+| `1.0.23-beta.2+mc26.1.2` | 26.1.2 | Beta |
+
+更早的版本（`0.8.8-neo1.5.3+mc1.21.11`、`1.0.23-beta.1+mc26.1.2`）仍保留在仓库里，可以继续引用。
 
 ## 两件需要知道的事
 
